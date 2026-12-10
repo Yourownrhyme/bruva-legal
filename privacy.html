@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Funky Bro by Loco Kwokka</title>
+<style>
+:root { color-scheme: dark; }
+body { margin:0; background:#0A090E; color:#FFF7E8; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
+main { max-width:760px; margin:0 auto; padding:48px 22px 80px; }
+h1 { font-size:34px; line-height:1.2; margin:0 0 8px; }
+h2 { font-size:21px; margin:38px 0 10px; color:#FFE08A; }
+p, li { font-size:16px; }
+a { color:#FFB800; }
+.meta { color:#FFE08A; font-size:14px; margin-bottom:28px; }
+hr { border:none; border-top:1px solid #2b2438; margin:34px 0; }
+strong { color:#FFF7E8; }
+code { background:#17131f; padding:2px 6px; border-radius:6px; }
+nav a { margin-right:18px; font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Funky Bro</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a></nav>
+<hr>
+<h1>Funky Bro — Privacy Policy</h1>
+<p class="meta"><strong>Provided by:</strong> Loco Kwokka (independent solo studio)</p>
+<p class="meta"><strong>Effective Date:</strong> December 9, 2026</p>
+<p class="meta"><strong>App Bundle Identifier:</strong> <code>com.funkybro.app</code></p>
+<p class="meta"><strong>App Store Privacy Label:</strong> <strong>Data Not Collected</strong></p>
+<hr>
+<h2>1. The Short Version (100% On-Device Privacy Shield)</h2>
+<p>Funky Bro is built around one strict rule: <strong>your camera, microphone, photos, and videos never leave your iPhone or iPad.</strong></p>
+<ul>
+<li><strong>Zero Data Collection:</strong> We do not collect, transmit, store, sell, or share any personal data, usage analytics, crash telemetry, location data, or device identifiers.</li>
+<li><strong>Zero Accounts or Logins:</strong> You never create an account, enter an email address, or sign in to use Funky Bro.</li>
+<li><strong>Zero Ads and Zero Tracking:</strong> Funky Bro contains no advertising SDKs, no third-party analytics SDKs, and does not access your Advertising Identifier (IDFA) or request cross-app tracking permission.</li>
+<li><strong>100% Offline Capable:</strong> All real-time camera processing, depth and scene analysis, spatial audio mixing, video recording, and cutout sticker rendering run strictly on your device hardware.</li>
+</ul>
+<hr>
+<h2>2. How Device Permissions Are Used</h2>
+<p>Funky Bro requests only the minimum iOS permissions needed to capture and save your videos, photos, and stickers:</p>
+<ul>
+<li><strong>Camera (<code>NSCameraUsageDescription</code>):</strong> Used solely to display the live camera preview and render real-time spatial reality anomalies directly on your device GPU. Live camera frames are processed in temporary memory and discarded immediately unless you actively record a video or take a photo.</li>
+<li><strong>Microphone (<code>NSMicrophoneUsageDescription</code>):</strong> Used solely to record ambient room audio into your video takes and, if you enable the optional Clap/Laugh trigger, to detect a sudden local sound peak on-device. Audio is never streamed or sent to any server.</li>
+<li><strong>Photos Library — Add Only (<code>NSPhotoLibraryAddUsageDescription</code>):</strong> Used solely when you tap Save or Export to write a finished video, photo, or transparent PNG cutout sticker to your Photos library. Funky Bro does not read or scan your existing photo library.</li>
+</ul>
+<hr>
+<h2>3. Sharing Videos and Stickers</h2>
+<p>When you tap a share button (such as TikTok, Instagram Reels, Instagram Stories, Telegram, or the native iOS Share Sheet), Funky Bro hands your local file directly to iOS or the destination app you chose on your own device. For Instagram Stories handoff, media is placed on the local system pasteboard with <code>localOnly</code> enabled and an automatic 5-minute expiration. Nothing is uploaded by Funky Bro prior to your explicit share action. Once you hand a file to a third-party social app, that app's own privacy policy applies.</p>
+<hr>
+<h2>4. Purchases, Ads, and Tracking — None</h2>
+<p>Version 1.0 of Funky Bro is <strong>completely free</strong>: there are no subscriptions, no in-app purchases, no ads, and no tracking of any kind, so there is no payment or billing data to handle.</p>
+<ul>
+<li>Funky Bro never receives or stores your Apple ID, payment card details, billing address, or personal identity, because it never asks for them.</li>
+<li>Small app-preference state (such as which frequency mode you last used) is stored locally on your device using Apple's local preferences storage (<code>UserDefaults</code>) and never leaves the device.</li>
+</ul>
+<hr>
+<h2>5. Apple Privacy Manifest (<code>PrivacyInfo.xcprivacy</code>)</h2>
+<p>In full compliance with Apple's Privacy Manifest requirements:</p>
+<ul>
+<li><code>NSPrivacyTracking</code>: <code>false</code></li>
+<li><code>NSPrivacyTrackingDomains</code>: none (<code>[]</code>)</li>
+<li><code>NSPrivacyCollectedDataTypes</code>: none (<code>[]</code>)</li>
+<li><strong>Required Reason APIs accessed strictly locally:</strong></li>
+<li><code>NSPrivacyAccessedAPICategoryUserDefaults</code> (<code>CA92.1</code>): Saves your local daily flash state and app preferences within Funky Bro's own sandbox.</li>
+<li><code>NSPrivacyAccessedAPICategorySystemBootTime</code> (<code>35F9.1</code>): Measures monotonic elapsed time between local app sessions to ensure fair daily flash resets without using any network server.</li>
+<li><code>NSPrivacyAccessedAPICategoryFileTimestamp</code> (<code>C617.1</code>): Reads file size metadata of temporary videos and local assets inside Funky Bro's own app container.</li>
+</ul>
+<hr>
+<h2>6. Children's Privacy</h2>
+<p>Because Funky Bro collects <strong>zero personal data</strong> from any user of any age, we do not knowingly or unknowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+<hr>
+<h2>7. Policy Updates &amp; Contact</h2>
+<p>If we ever update this Privacy Policy, the revised version will be posted here with an updated effective date.</p>
+<p>For privacy questions or support inquiries, contact: <strong>privacy@funkybro.app</strong></p>
+</main>
+</body>
+</html>
